@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const api = axios.create({baseURL:"http://localhost:5000/api"},);          /* the baseURL is fixed into api */
+const api = axios.create({baseURL:"https://login-page-16i0.onrender.com/api"},);          /* the baseURL is fixed into api */
 
 api.interceptors.request.use((config) => {                             /* when the api request sent from browser it is paused here */
     const token = localStorage.getItem("token");
